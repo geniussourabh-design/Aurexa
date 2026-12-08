@@ -30,7 +30,7 @@ jobs:
       - name: Extract site files
         run: |
           mkdir public
-          unzip -q Aurexa_Static_Site_Files.zip -d public
+          unzip -q Aurexa_Static_Sites_Files.zip -d public
           touch public/.nojekyll
 
       - name: Upload site artifact
